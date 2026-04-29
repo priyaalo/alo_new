@@ -1,5 +1,5 @@
 import React from 'react'
-import Home from './home/index'
+import Home from './home'
 import { Fragment } from 'react'
 
 const BoilerCode = () => {
